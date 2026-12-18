@@ -1,0 +1,8 @@
+{
+  "display_name": "ST Lab: Jump to Latest",
+  "loading_order": 120,
+  "js": "index.js",
+  "author": "ST Lab",
+  "version": "0.1.2",
+  "minimum_client_version": "1.19.0"
+}
